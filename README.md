@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [a2aproject/a2a-inspector](https://github.com/a2aproject/a2a-inspector) · License: Apache-2.0
+
 # A2A Inspector
 
 <div align="center" width="800">
