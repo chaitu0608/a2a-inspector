@@ -1,0 +1,65 @@
+# Git and GitHub
+.git
+.gitignore
+.github
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Docs and license
+**/*.md
+LICENSE
+
+# Build output; the image builds its own
+ui/dist
+/a2a-inspector
+/dist
+
+# Node
+**/node_modules
+**/npm-debug.log*
+**/.npm
+**/.eslintcache
+**/*.tsbuildinfo
+**/coverage
+
+# Tests
+**/*_test.go
+**/testdata
+ui/src/**/*.test.ts
+ui/src/**/*.test.tsx
+ui/src/test
+
+# Tooling the image build doesn't use
+.golangci.yml
+.goreleaser.yaml
+.pre-commit-config.yaml
+.release-please-manifest.json
+release-please-config.json
+scripts
+ui/scripts
+ui/eslint.config.js
+
+# Editors and IDEs
+.vscode
+.idea
+**/*.swp
+**/*~
+
+# OS generated files
+**/.DS_Store
+**/._*
+**/Thumbs.db
+**/ehthumbs.db
+.Spotlight-V100
+.Trashes
+
+# Logs and temporary files
+**/*.log
+tmp
+temp
+
+# Local secrets
+**/.env
+**/.env.*
